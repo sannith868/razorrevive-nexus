@@ -1,0 +1,21 @@
+{
+  "policy_version": "RR-SAFETY-1.0",
+  "maximum_autonomous_amount": 20000,
+  "maximum_discount_percentage": 5,
+  "maximum_contact_attempts": 3,
+  "minimum_cooldown_minutes": 30,
+  "human_approval_enabled": true,
+  "quiet_hours_enabled": false,
+  "quiet_hours_start": 22,
+  "quiet_hours_end": 8,
+  "require_customer_opt_out": true,
+  "allowed_channels": [
+    "WhatsApp",
+    "Email",
+    "In-App"
+  ],
+  "blocked_failure_reasons": [
+    "invoice_disputed",
+    "card_blocked"
+  ]
+}
